@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>ONG Esperança Viva - Projetos Sociais</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça os projetos sociais da ONG Esperança Viva e saiba como ser voluntário ou fazer uma doação.">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/utilities.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="assets/img/logo-ong.png" alt="Logotipo da ONG Esperança Viva">
+                <span>Esperança Viva</span>
+            </a>
+            <nav class="main-nav" aria-label="Navegação principal">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li class="nav-item-dropdown">
+                        <button class="nav-link nav-link--button" aria-haspopup="true" aria-expanded="true">
+                            Projetos
+                            <span class="nav-caret" aria-hidden="true">▾</span>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a href="projetos.html" class="dropdown-link">Projetos sociais</a></li>
+                            <li><a href="#titulo-voluntariado" class="dropdown-link">Voluntariado</a></li>
+                            <li><a href="#titulo-doacoes" class="dropdown-link">Como doar</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="cadastro.html" class="nav-link">Cadastro</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav id="menu-mobile" class="mobile-nav" aria-label="Navegação móvel">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Início</a></li>
+                <li class="mobile-nav-item-dropdown">
+                    <button class="mobile-nav-link mobile-nav-link--button" aria-haspopup="true" aria-expanded="false">
+                        Projetos
+                        <span class="nav-caret" aria-hidden="true">▾</span>
+                    </button>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="projetos.html" class="mobile-dropdown-link">Projetos sociais</a></li>
+                        <li><a href="#titulo-voluntariado" class="mobile-dropdown-link">Voluntariado</a></li>
+                        <li><a href="#titulo-doacoes" class="mobile-dropdown-link">Como doar</a></li>
+                    </ul>
+                </li>
+                <li><a href="cadastro.html" class="mobile-nav-link">Cadastro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="section" aria-labelledby="titulo-projetos">
+            <div class="container">
+                <header class="section-header">
+                    <h1 id="titulo-projetos">Projetos sociais</h1>
+                    <p class="section-subtitle">Conheça nossas frentes de atuação e como você pode contribuir.</p>
+                </header>
+
+                <div class="grid grid-3">
+                    <article class="card card-project">
+                        <span class="badge badge-primary">Educação</span>
+                        <h2>Reforço Escolar Comunitário</h2>
+                        <p>Projeto voltado para crianças de 7 a 14 anos com dificuldades de aprendizado.</p>
+                        <p><strong>Voluntários:</strong> professores, estudantes de pedagogia e monitores.</p>
+                        <figure class="card__media">
+                            <img src="assets/img/projeto-reforco.jpg" alt="Sala de aula com crianças e voluntários em atividade de reforço escolar">
+                        </figure>
+                        <button class="btn btn-outline" data-open-modal="modal-reforco">Ver detalhes</button>
+                    </article>
+
+                    <article class="card card-project">
+                        <span class="badge badge-secondary">Geração de renda</span>
+                        <h2>Oficinas de Geração de Renda</h2>
+                        <p>Oficinas de artesanato, culinária e empreendedorismo para famílias em vulnerabilidade.</p>
+                        <p><strong>Voluntários:</strong> instrutores, facilitadores e apoio logístico.</p>
+                        <figure class="card__media">
+                            <img src="assets/img/projeto-oficinas.jpg" alt="Participantes em oficina de artesanato promovida pela ONG">
+                        </figure>
+                        <button class="btn btn-outline" data-open-modal="modal-oficinas">Ver detalhes</button>
+                    </article>
+
+                    <article class="card card-project">
+                        <span class="badge badge-accent">Saúde</span>
+                        <h2>Saúde em Movimento</h2>
+                        <p>Ações de saúde preventiva, com palestras, orientações e mutirões de atendimento básico.</p>
+                        <p><strong>Voluntários:</strong> profissionais e estudantes da área da saúde.</p>
+                        <figure class="card__media">
+                            <img src="assets/img/projeto-saude.jpg" alt="Profissional de saúde aferindo pressão de moradora da comunidade">
+                        </figure>
+                        <button class="btn btn-outline" data-open-modal="modal-saude">Ver detalhes</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="titulo-voluntariado">
+            <div class="container grid grid-2">
+                <div>
+                    <h2>Seja voluntário</h2>
+                    <p>Você pode atuar pontualmente em ações específicas ou de forma contínua em um dos projetos.</p>
+                    <ul class="list list-check">
+                        <li>Disponibilidade mínima: 4 horas mensais;</li>
+                        <li>Formações e capacitações oferecidas pela ONG;</li>
+                        <li>Certificado digital de participação.</li>
+                    </ul>
+                    <a href="cadastro.html" class="btn btn-primary">Quero me cadastrar</a>
+                </div>
+                <figure class="media-card">
+                    <img src="assets/img/equipe-ong.jpg" alt="Voluntários da ONG em ação">
+                    <figcaption>Voluntariado organizado gera impacto contínuo.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="titulo-doacoes">
+            <div class="container grid grid-2">
+                <div>
+                    <h2>Como doar</h2>
+                    <p>As doações permitem manter e expandir nossos projetos.</p>
+                    <div class="alert alert-info">
+                        <strong>Chave PIX:</strong> doacoes@esperancaviva.org.br
+                    </div>
+                    <ul class="list">
+                        <li>Doação mensal recorrente;</li>
+                        <li>Doação pontual por PIX ou boleto;</li>
+                        <li>Doação de materiais escolares, alimentos e itens de higiene.</li>
+                    </ul>
+                </div>
+                <figure class="media-card">
+                    <img src="assets/img/doacoes.jpg" alt="Caixas de doações com alimentos e materiais escolares">
+                    <figcaption>Doações sendo organizadas pela equipe da ONG.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <p>&copy; 2025 ONG Esperança Viva. Transparência e impacto social.</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal-reforco" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content">
+            <header class="modal__header">
+                <h2>Reforço Escolar Comunitário</h2>
+                <button class="modal__close" aria-label="Fechar modal" data-close-modal>&times;</button>
+            </header>
+            <div class="modal__body">
+                <p>Aulas de reforço escolar, acompanhamento pedagógico, atividades lúdicas e orientação às famílias.</p>
+            </div>
+            <footer class="modal__footer">
+                <a href="cadastro.html" class="btn btn-primary">Quero ajudar</a>
+                <button class="btn btn-ghost" data-close-modal>Fechar</button>
+            </footer>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-oficinas" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content">
+            <header class="modal__header">
+                <h2>Oficinas de Geração de Renda</h2>
+                <button class="modal__close" aria-label="Fechar modal" data-close-modal>&times;</button>
+            </header>
+            <div class="modal__body">
+                <p>Oficinas práticas com foco em habilidades que podem gerar renda complementar para as famílias.</p>
+            </div>
+            <footer class="modal__footer">
+                <a href="cadastro.html" class="btn btn-primary">Quero ajudar</a>
+                <button class="btn btn-ghost" data-close-modal>Fechar</button>
+            </footer>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-saude" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content">
+            <header class="modal__header">
+                <h2>Saúde em Movimento</h2>
+                <button class="modal__close" aria-label="Fechar modal" data-close-modal>&times;</button>
+            </header>
+            <div class="modal__body">
+                <p>Mutirões de saúde com aferição de pressão, orientação nutricional e encaminhamentos para serviços públicos.</p>
+            </div>
+            <footer class="modal__footer">
+                <a href="cadastro.html" class="btn btn-primary">Quero ajudar</a>
+                <button class="btn btn-ghost" data-close-modal>Fechar</button>
+            </footer>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>
